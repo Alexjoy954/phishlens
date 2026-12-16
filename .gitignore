@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment & Secrets
+.env
+*.env.local
+
+# Database & Generated Artifacts
+*.db
+*.sqlite
+*.sqlite3
+backend/data/
+ml/artifacts/*.joblib
+ml/datasets/*.csv
+!ml/datasets/sample_synthetic_urls.csv
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
