@@ -118,15 +118,7 @@ pytest tests/ -v
 
 ---
 
-## Screenshots Guidance (For Portfolio)
 
-Recommended screenshots to capture after running locally:
-1. **Dashboard Overview:** Showing KPI cards, risk distribution pie chart, and indicator bar chart.
-2. **URL Scanner Results:** Showing the circular risk gauge, non-clickable URL display, and indicator breakdown cards.
-3. **Analytics & ML Evaluation:** Showing confusion matrix and feature importance chart.
-4. **PDF Report:** First page of an exported ReportLab assessment PDF.
-
----
 
 ## Limitations & Troubleshooting
 
